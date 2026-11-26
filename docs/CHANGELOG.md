@@ -2,6 +2,101 @@
 
 Newest first. Each entry lists the service locations added to, removed from or moved within a region since the previous run.
 
+## 2026-11-26 06:34 UTC
+
+43 added, 11 removed, 1 moved across 12 region(s).
+
+### Alabama — 11 → 12
+
+- **added** University of North Alabama — University of North Alabama `(34.8085267, -87.679136)`
+
+### Arizona — 92 → 92
+
+- **added** Mary C Oâ€™Brien Accommodation District #90 — Pinal County Schools Business Services `(33.0320282, -111.3866781)`
+- **removed** Mary C O’Brien Accommodation District #90 — Pinal County Schools Business Services `(33.0320282, -111.3866781)`
+
+### Arkansas — 17 → 18
+
+- **added** University of Arkansas Division of Agriculture — UARK Division of Agriculture - Little Rock `(34.7306628, -92.3401183)`
+
+### California — 191 → 191
+
+- **added** San JosÃ© State University — San Jose State University `(37.3351424, -121.8812758)`
+- **removed** San José State University — San Jose State University `(37.3351424, -121.8812758)`
+
+### Colorado — 20 → 20
+
+- **added** Nicoleâ€™s House — Dobbs Farms `(39.6048851, -104.7476634)`
+- **removed** Nicole’s House — Dobbs Farms `(39.6048851, -104.7476634)`
+
+### Connecticut — 176 → 189
+
+- **added** Canterbury Public Library — Canterbury Public Library - Outdoor `(41.6962086, -71.9935614)`
+- **added** City Of Meriden, CT — Augusta Curtis Cultural Center `(41.5354955, -72.7977151)`
+- **added** Easton, Redding, Region 9 — Central Office `(41.2517279, -73.2952917)`
+- **added** Easton, Redding, Region 9 — John Read Middle School `(41.3055169, -73.401906)`
+- **added** Guilford Free Library — Guilford Free Library `(41.2840167, -72.6808727)`
+- **added** Omni Hotels & Resorts — Omni New Haven Hotel at Yale `(41.3056934, -72.9271791)`
+- **added** Town of East Hartford — Martin Park, East Hartford `(41.7659259, -72.6446005)`
+- **added** Town of Windsor — LP Wilson Community Center `(41.8227536, -72.6747074)`
+- **added** Town of Windsor — Northwest Park `(41.8994763, -72.7038593)`
+- **added** Town of Windsor — Wilson Branch Library `(41.8132586, -72.657614)`
+- **added** Town of Windsor — Wilson Gateway Park `(41.815302, -72.6563236)`
+- **added** Town of Windsor — Windsor Discovery Center &amp; Montessori School `(41.8576268, -72.6353455)`
+- **added** Town of Windsor — Windsor Public Library - Main `(41.8489719, -72.6443614)`
+- **added** Town of Windsor — Windsor Town Hall `(41.8503732, -72.6433188)`
+- **removed** Ansonia Library — Ansonia Library `(41.3451624, -73.0767009)`
+
+### Michigan — 515 → 518
+
+- **added** GISD — GISD Business Services `(42.9449011, -83.716234)`
+- **added** GISD — GISD Davis Building `(42.9579288, -83.727457)`
+- **added** GISD — GISD Early Childhood Programs and Services `(42.9561497, -83.7221222)`
+- **added** GISD — GISD Elmer Knopf Learning Center `(42.9586052, -83.7113581)`
+- **added** River Rouge Sch Dist — Ann Visger Preparatory Academy (PreK&#226;&#8364;&#8220;5) `(42.2645855, -83.1362401)`
+- **added** River Rouge Sch Dist — Clarence B. Sabbath Middle School (6&#226;&#8364;&#8220;8) `(42.2710321, -83.1465569)`
+- **added** River Rouge Sch Dist — River Rouge STEM Academy (PreK&#226;&#8364;&#8220;8) `(42.2744022, -83.1307077)`
+- **added** Viewlands — Hedrick Rd. `(45.4392358, -84.9369715)`
+- **removed** GISD — Genesee ISD `(42.9579288, -83.727457)`
+- **removed** Keason's House — Viewlands `(45.4392358, -84.9369715)`
+- **removed** River Rouge Sch Dist — Ann Visger Preparatory Academy (PreK&#8211;5) `(42.2645855, -83.1362401)`
+- **removed** River Rouge Sch Dist — Clarence B. Sabbath Middle School (6&#8211;8) `(42.2710321, -83.1465569)`
+- **removed** River Rouge Sch Dist — River Rouge STEM Academy (PreK&#8211;8) `(42.2744022, -83.1307077)`
+
+### Missouri — 73 → 77
+
+- **added** Cape Girardeau 63 — Cape Central High School `(37.27666, -89.5650144)`
+- **added** Cape Girardeau 63 — Cape Girardeau 63 `(37.3113861, -89.5482891)`
+- **added** Cape Girardeau 63 — Cape Girardeau Career &amp; Technology Center `(37.2738764, -89.5648853)`
+- **added** Marshall Public Library — Marshall Public Library `(39.122569, -93.1962747)`
+
+### Nebraska — 363 → 366
+
+- **added** ESU 01 - Umo Ho Nation Public School — Umo&#226;&#129;&#191;ho&#226;&#129;&#191; Nation Public School `(42.113191, -96.355323)`
+- **added** Network Nebraska - ESU 01 - Hartington-Newcastle Public Schools — Hartington-Newcastle Public Schools `(42.6152326, -97.2639599)`
+- **added** Network Nebraska - ESU 08 — ESU8 Main Office `(42.1277732, -98.0302429)`
+- **added** Network Nebraska - ESU 17 — ESU 17 Tech Center `(42.5504263, -99.8454638)`
+- **removed** ESU 01 - Umo Ho Nation Public School — Umo&#8319;ho&#8319; Nation Public School `(42.113191, -96.355323)`
+
+### New York — 164 → 164
+
+- **moved** The Chan Zuckerberg Biohub, Inc. — CZ Biohub NY `(40.8419115, -73.9421392)` → `(40.8183268, -73.9578409)`
+
+### Utah — 788 → 788
+
+- **added** State of Utah Department of Technology Services — Assessor&#226;&#8364;&#8482;s Office `(38.5738642, -109.548162)`
+- **removed** State of Utah Department of Technology Services — Assessor&#8217;s Office `(38.5738642, -109.548162)`
+
+### Wisconsin — 210 → 217
+
+- **added** Winnefox Library System — Berlin Public Library `(43.969504, -88.9476238)`
+- **added** Winnefox Library System — Campbellsport Public Library `(43.5998292, -88.2760523)`
+- **added** Winnefox Library System — Elisha D. Smith Public Library `(44.2033792, -88.446618)`
+- **added** Winnefox Library System — Neenah Public Library `(44.1849849, -88.4577188)`
+- **added** Winnefox Library System — Oshkosh Public Library `(44.0181164, -88.5358806)`
+- **added** Winnefox Library System — Ripon Public Library `(43.8474624, -88.8390676)`
+- **added** Wisconsin Center District — Baird Center `(43.0393249, -87.9161189)`
+
 ## 2026-10-15 06:46 UTC
 
 10 added, 1 removed across 2 region(s).

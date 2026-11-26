@@ -1,5 +1,5 @@
 {
- "last_changed": "2026-10-15",
+ "last_changed": "2026-11-26",
  "regions": {
   "ak": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
@@ -68,7 +68,7 @@
   "al": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
    "boundary_sha256": "bdc33baf1be8ca173e8c516a4b089a66fa105296133148e24f110e58be21858e",
-   "count": 11,
+   "count": 12,
    "name": "Alabama",
    "placemarks": [
     {
@@ -142,6 +142,13 @@
      "org": "University of Alabama in Huntsville"
     },
     {
+     "dhash": "6fa1e6a5401d8c7b",
+     "lat": "34.8085267",
+     "loc": "University of North Alabama",
+     "lon": "-87.679136",
+     "org": "University of North Alabama"
+    },
+    {
      "dhash": "46b6cf6a34aa72d0",
      "lat": "32.5893978",
      "loc": "VCOM-AC",
@@ -153,7 +160,7 @@
   "ar": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
    "boundary_sha256": "0e2e3845d3b475456d8b7a661c211027b9b40a694e43e78022bc06a8ac8697ad",
-   "count": 17,
+   "count": 18,
    "name": "Arkansas",
    "placemarks": [
     {
@@ -255,7 +262,7 @@
      "org": "University of Arkansas at Little Rock"
     },
     {
-     "dhash": "e8175640624c6d54",
+     "dhash": "32710a20d8d2088f",
      "lat": "36.0946271",
      "loc": "Milo Shult Agricultural Research Extension Center",
      "lon": "-94.1808512",
@@ -266,6 +273,13 @@
      "lat": "36.0869888",
      "loc": "UADA Veterinary Diagnostic Lab",
      "lon": "-94.1898767",
+     "org": "University of Arkansas Division of Agriculture"
+    },
+    {
+     "dhash": "7fa2890d06859243",
+     "lat": "34.7306628",
+     "loc": "UARK Division of Agriculture - Little Rock",
+     "lon": "-92.3401183",
      "org": "University of Arkansas Division of Agriculture"
     },
     {
@@ -617,7 +631,7 @@
      "lat": "33.0320282",
      "loc": "Pinal County Schools Business Services",
      "lon": "-111.3866781",
-     "org": "Mary C O\u2019Brien Accommodation District #90"
+     "org": "Mary C O\u00e2\u20ac\u2122Brien Accommodation District #90"
     },
     {
      "dhash": "57f18b1ef1abba89",
@@ -1738,7 +1752,7 @@
      "lat": "37.3351424",
      "loc": "San Jose State University",
      "lon": "-121.8812758",
-     "org": "San Jos\u00e9 State University"
+     "org": "San Jos\u00c3\u00a9 State University"
     },
     {
      "dhash": "ef5d44a8c5b0c040",
@@ -2341,7 +2355,7 @@
      "lat": "39.6048851",
      "loc": "Dobbs Farms",
      "lon": "-104.7476634",
-     "org": "Nicole\u2019s House"
+     "org": "Nicole\u00e2\u20ac\u2122s House"
     },
     {
      "dhash": "d5e09b3ee586985c",
@@ -2425,7 +2439,7 @@
   "ct": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
    "boundary_sha256": "aea0b919e351b7e5bc2b03586d5784e33d9201d8bbc96c1957e2c16f59d6ec4a",
-   "count": 176,
+   "count": 189,
    "name": "Connecticut",
    "placemarks": [
     {
@@ -2485,13 +2499,6 @@
      "org": "Ansonia High School"
     },
     {
-     "dhash": "1e43b61e0fe42a21",
-     "lat": "41.3451624",
-     "loc": "Ansonia Library",
-     "lon": "-73.0767009",
-     "org": "Ansonia Library"
-    },
-    {
      "dhash": "4049ec3d2ccb090a",
      "lat": "41.7897837",
      "loc": "Avon Free Public Library",
@@ -2534,6 +2541,13 @@
      "org": "Brookfield Public Schools"
     },
     {
+     "dhash": "b492a9fc45ec53b7",
+     "lat": "41.6962086",
+     "loc": "Canterbury Public Library - Outdoor",
+     "lon": "-71.9935614",
+     "org": "Canterbury Public Library"
+    },
+    {
      "dhash": "b4c19e681f961f5b",
      "lat": "41.693255",
      "loc": "Main Campus",
@@ -2546,6 +2560,13 @@
      "loc": "Choate Rosemary Hall",
      "lon": "-72.8095424",
      "org": "Choate Rosemary Hall"
+    },
+    {
+     "dhash": "70f737459a041c75",
+     "lat": "41.5354955",
+     "loc": "Augusta Curtis Cultural Center",
+     "lon": "-72.7977151",
+     "org": "City Of Meriden, CT"
     },
     {
      "dhash": "a6eef061034d2f69",
@@ -2954,6 +2975,20 @@
      "org": "Eastern Connecticut State University"
     },
     {
+     "dhash": "134c47f2a9c4a50a",
+     "lat": "41.2517279",
+     "loc": "Central Office",
+     "lon": "-73.2952917",
+     "org": "Easton, Redding, Region 9"
+    },
+    {
+     "dhash": "00b879265dc75515",
+     "lat": "41.3055169",
+     "loc": "John Read Middle School",
+     "lon": "-73.401906",
+     "org": "Easton, Redding, Region 9"
+    },
+    {
      "dhash": "483c3acf52ccd056",
      "lat": "41.1612052",
      "loc": "Fairfield University",
@@ -2966,6 +3001,13 @@
      "loc": "Goodwin University",
      "lon": "-72.6402993",
      "org": "Goodwin University"
+    },
+    {
+     "dhash": "8bbeb6d3a498bdb3",
+     "lat": "41.2840167",
+     "loc": "Guilford Free Library",
+     "lon": "-72.6808727",
+     "org": "Guilford Free Library"
     },
     {
      "dhash": "a7badf2e6f38cdfb",
@@ -3318,6 +3360,13 @@
      "org": "Oakdale Fire Department"
     },
     {
+     "dhash": "9d853491591ef5d9",
+     "lat": "41.3056934",
+     "loc": "Omni New Haven Hotel at Yale",
+     "lon": "-72.9271791",
+     "org": "Omni Hotels & Resorts"
+    },
+    {
      "dhash": "52bc2c56e780f70f",
      "lat": "41.3549599",
      "loc": "Public Library of New London",
@@ -3472,6 +3521,13 @@
      "org": "Town of Colchester"
     },
     {
+     "dhash": "c7de5b6102406f54",
+     "lat": "41.7659259",
+     "loc": "Martin Park, East Hartford",
+     "lon": "-72.6446005",
+     "org": "Town of East Hartford"
+    },
+    {
      "dhash": "c1bb3ca9c2cdd0c8",
      "lat": "41.3451393",
      "loc": "Groton Community Center",
@@ -3554,6 +3610,55 @@
      "loc": "Senior and Disabled Center",
      "lon": "-72.7296921",
      "org": "Town of Newington"
+    },
+    {
+     "dhash": "51c841cd7d0b5675",
+     "lat": "41.8227536",
+     "loc": "LP Wilson Community Center",
+     "lon": "-72.6747074",
+     "org": "Town of Windsor"
+    },
+    {
+     "dhash": "b6f3e66316fe6095",
+     "lat": "41.8994763",
+     "loc": "Northwest Park",
+     "lon": "-72.7038593",
+     "org": "Town of Windsor"
+    },
+    {
+     "dhash": "02526323904b09c1",
+     "lat": "41.8132586",
+     "loc": "Wilson Branch Library",
+     "lon": "-72.657614",
+     "org": "Town of Windsor"
+    },
+    {
+     "dhash": "5d14dac31da1e76d",
+     "lat": "41.815302",
+     "loc": "Wilson Gateway Park",
+     "lon": "-72.6563236",
+     "org": "Town of Windsor"
+    },
+    {
+     "dhash": "eadc41e3616494e6",
+     "lat": "41.8576268",
+     "loc": "Windsor Discovery Center &amp; Montessori School",
+     "lon": "-72.6353455",
+     "org": "Town of Windsor"
+    },
+    {
+     "dhash": "c806ff15eaa338f3",
+     "lat": "41.8489719",
+     "loc": "Windsor Public Library - Main",
+     "lon": "-72.6443614",
+     "org": "Town of Windsor"
+    },
+    {
+     "dhash": "fa0fcabc518d72cf",
+     "lat": "41.8503732",
+     "loc": "Windsor Town Hall",
+     "lon": "-72.6433188",
+     "org": "Town of Windsor"
     },
     {
      "dhash": "5c0dc44d5a2fa491",
@@ -7642,7 +7747,7 @@
   "mi": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
    "boundary_sha256": "464cab9b4304b547f197e90dd8a5d061c9c7ff1a1d3d8f75967dd8b0f8bd2fa9",
-   "count": 515,
+   "count": 518,
    "name": "Michigan",
    "placemarks": [
     {
@@ -9326,10 +9431,31 @@
      "org": "Eastern Michigan University"
     },
     {
-     "dhash": "ad13cd9b589e0bf0",
+     "dhash": "94c72a2c7308aa0d",
+     "lat": "42.9449011",
+     "loc": "GISD Business Services",
+     "lon": "-83.716234",
+     "org": "GISD"
+    },
+    {
+     "dhash": "80291c8dbd6fc6f5",
      "lat": "42.9579288",
-     "loc": "Genesee ISD",
+     "loc": "GISD Davis Building",
      "lon": "-83.727457",
+     "org": "GISD"
+    },
+    {
+     "dhash": "4aea40afff3284fb",
+     "lat": "42.9561497",
+     "loc": "GISD Early Childhood Programs and Services",
+     "lon": "-83.7221222",
+     "org": "GISD"
+    },
+    {
+     "dhash": "fa1593711d055176",
+     "lat": "42.9586052",
+     "loc": "GISD Elmer Knopf Learning Center",
+     "lon": "-83.7113581",
      "org": "GISD"
     },
     {
@@ -9485,13 +9611,6 @@
      "loc": "Kalamazoo College Main Campus",
      "lon": "-85.6012572",
      "org": "Kalamazoo College"
-    },
-    {
-     "dhash": "6386f70d028b2f56",
-     "lat": "45.4392358",
-     "loc": "Viewlands",
-     "lon": "-84.9369715",
-     "org": "Keason's House"
     },
     {
      "dhash": "a1a5d8182af54706",
@@ -11006,16 +11125,16 @@
      "org": "Redford Township District Library"
     },
     {
-     "dhash": "29f78c52d9da2543",
+     "dhash": "cac072e93ad4f710",
      "lat": "42.2645855",
-     "loc": "Ann Visger Preparatory Academy (PreK&#8211;5)",
+     "loc": "Ann Visger Preparatory Academy (PreK&#226;&#8364;&#8220;5)",
      "lon": "-83.1362401",
      "org": "River Rouge Sch Dist"
     },
     {
-     "dhash": "2012fc5c841886ca",
+     "dhash": "2fd2f10a1697f15a",
      "lat": "42.2710321",
-     "loc": "Clarence B. Sabbath Middle School (6&#8211;8)",
+     "loc": "Clarence B. Sabbath Middle School (6&#226;&#8364;&#8220;8)",
      "lon": "-83.1465569",
      "org": "River Rouge Sch Dist"
     },
@@ -11034,9 +11153,9 @@
      "org": "River Rouge Sch Dist"
     },
     {
-     "dhash": "1692d5f5f230096d",
+     "dhash": "062efc52284b0a55",
      "lat": "42.2744022",
-     "loc": "River Rouge STEM Academy (PreK&#8211;8)",
+     "loc": "River Rouge STEM Academy (PreK&#226;&#8364;&#8220;8)",
      "lon": "-83.1307077",
      "org": "River Rouge Sch Dist"
     },
@@ -11151,6 +11270,13 @@
      "loc": "Main Campus",
      "lon": "-83.6892505",
      "org": "University of Michigan-Flint"
+    },
+    {
+     "dhash": "28e7c1f952dcab2f",
+     "lat": "45.4392358",
+     "loc": "Hedrick Rd.",
+     "lon": "-84.9369715",
+     "org": "Viewlands"
     },
     {
      "dhash": "98f709c27d855515",
@@ -12264,9 +12390,30 @@
   "mo": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
    "boundary_sha256": "5d648fbe5e8f72637bd461c0cf8d4095cce8ee8d7ef79711a7879595ac614e4f",
-   "count": 73,
+   "count": 77,
    "name": "Missouri",
    "placemarks": [
+    {
+     "dhash": "61da3b60a79ed826",
+     "lat": "37.27666",
+     "loc": "Cape Central High School",
+     "lon": "-89.5650144",
+     "org": "Cape Girardeau 63"
+    },
+    {
+     "dhash": "27fc64f85461786d",
+     "lat": "37.3113861",
+     "loc": "Cape Girardeau 63",
+     "lon": "-89.5482891",
+     "org": "Cape Girardeau 63"
+    },
+    {
+     "dhash": "b6408fa3cde10cc1",
+     "lat": "37.2738764",
+     "loc": "Cape Girardeau Career &amp; Technology Center",
+     "lon": "-89.5648853",
+     "org": "Cape Girardeau 63"
+    },
     {
      "dhash": "810cc32409978080",
      "lat": "38.81183",
@@ -12385,6 +12532,13 @@
      "loc": "Warrensburg CBOC",
      "lon": "-93.71927",
      "org": "Department of Veterans Affairs"
+    },
+    {
+     "dhash": "f31f02583cb3eed8",
+     "lat": "39.122569",
+     "loc": "Marshall Public Library",
+     "lon": "-93.1962747",
+     "org": "Marshall Public Library"
     },
     {
      "dhash": "3079135c82eddcd8",
@@ -14005,7 +14159,7 @@
   "ne": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
    "boundary_sha256": "a09700c26faf4182df6c698f03728c8c1fc8fbe353d5b419c8b389f1526865b6",
-   "count": 363,
+   "count": 366,
    "name": "Nebraska",
    "placemarks": [
     {
@@ -14191,91 +14345,91 @@
      "org": "Chadron State College"
     },
     {
-     "dhash": "30949d081c9edd35",
+     "dhash": "a0d471e2abe12c2f",
      "lat": "41.4572085",
      "loc": "Cassette House",
      "lon": "-97.3733174",
      "org": "Columbus Public Schools"
     },
     {
-     "dhash": "0f92f170c86582f8",
+     "dhash": "f5669fd5da3bc7ae",
      "lat": "41.418481",
      "loc": "Centennial Elementry School",
      "lon": "-97.3336811",
      "org": "Columbus Public Schools"
     },
     {
-     "dhash": "162898da0a3af7ee",
+     "dhash": "f5f89566e65455c9",
      "lat": "41.4585887",
      "loc": "Columbus High School",
      "lon": "-97.3719147",
      "org": "Columbus Public Schools"
     },
     {
-     "dhash": "2d70cea97510b2d6",
+     "dhash": "70203dfd92e55d25",
      "lat": "41.442341",
      "loc": "Columbus Middle School",
      "lon": "-97.3546046",
      "org": "Columbus Public Schools"
     },
     {
-     "dhash": "db988881a4310b46",
+     "dhash": "d29e3d7177861d00",
      "lat": "41.4327385",
      "loc": "Columbus Public Schools Administration Office",
      "lon": "-97.3572303",
      "org": "Columbus Public Schools"
     },
     {
-     "dhash": "486ad92bc3a16c0f",
+     "dhash": "9b8aae3e0272a51d",
      "lat": "41.4400103",
      "loc": "Columbus Public Schools Maintenance Facility",
      "lon": "-97.3880838",
      "org": "Columbus Public Schools"
     },
     {
-     "dhash": "3f081043343fbfa1",
+     "dhash": "3a44ffd0cb9c81dc",
      "lat": "41.4365898",
      "loc": "Emerson Elementry School",
      "lon": "-97.357142",
      "org": "Columbus Public Schools"
     },
     {
-     "dhash": "a342b056c670cc83",
+     "dhash": "a01605b3deedac76",
      "lat": "41.4327894",
      "loc": "Kramer Child Development Center",
      "lon": "-97.3572995",
      "org": "Columbus Public Schools"
     },
     {
-     "dhash": "970fa5d70cff01b0",
+     "dhash": "b7f2395ddaeb0918",
      "lat": "41.4327894",
      "loc": "Kramer Preschool",
      "lon": "-97.3572995",
      "org": "Columbus Public Schools"
     },
     {
-     "dhash": "a7e58903026413f0",
+     "dhash": "4e163b5147e5dea7",
      "lat": "41.4527574",
      "loc": "Lost Creek Elementry",
      "lon": "-97.3694664",
      "org": "Columbus Public Schools"
     },
     {
-     "dhash": "4c7b5d885af5db7f",
+     "dhash": "92d8772d93b424a6",
      "lat": "41.4426038",
      "loc": "Non-Traditional Learning and Support Center",
      "lon": "-97.357986",
      "org": "Columbus Public Schools"
     },
     {
-     "dhash": "ba858765722718da",
+     "dhash": "dcb8dc4f3772e77a",
      "lat": "41.4465756",
      "loc": "North Park Elementry School",
      "lon": "-97.3542722",
      "org": "Columbus Public Schools"
     },
     {
-     "dhash": "1182fe3bd130d789",
+     "dhash": "608c5abfdedf6d2c",
      "lat": "41.436459",
      "loc": "West Park Elementry School",
      "lon": "-97.3785845",
@@ -14338,9 +14492,9 @@
      "org": "ESU 01 - South Sioux City Community Schools"
     },
     {
-     "dhash": "b3f39e1ff96f9142",
+     "dhash": "49a9f0ca6aa309be",
      "lat": "42.113191",
-     "loc": "Umo&#8319;ho&#8319; Nation Public School",
+     "loc": "Umo&#226;&#129;&#191;ho&#226;&#129;&#191; Nation Public School",
      "lon": "-96.355323",
      "org": "ESU 01 - Umo Ho Nation Public School"
     },
@@ -14882,6 +15036,13 @@
      "loc": "Bloomfield High School",
      "lon": "-97.6430486",
      "org": "Network Nebraska - ESU 01 - Bloomfield Community School"
+    },
+    {
+     "dhash": "da9e999d66e60957",
+     "lat": "42.6152326",
+     "loc": "Hartington-Newcastle Public Schools",
+     "lon": "-97.2639599",
+     "org": "Network Nebraska - ESU 01 - Hartington-Newcastle Public Schools"
     },
     {
      "dhash": "f36edcae4343bb12",
@@ -15444,6 +15605,13 @@
      "org": "Network Nebraska - ESU 07 - St. Edward Public Schools"
     },
     {
+     "dhash": "84eca4c302cab5e7",
+     "lat": "42.1277732",
+     "loc": "ESU8 Main Office",
+     "lon": "-98.0302429",
+     "org": "Network Nebraska - ESU 08"
+    },
+    {
      "dhash": "e38899d56361157a",
      "lat": "41.7788592",
      "loc": "Tekaham-Herman Public Schools",
@@ -15841,6 +16009,13 @@
      "loc": "Hershey Public Schools",
      "lon": "-101.0021689",
      "org": "Network Nebraska - ESU 16 - Hershey Public Schools"
+    },
+    {
+     "dhash": "f3e72cc3f8ee62ac",
+     "lat": "42.5504263",
+     "loc": "ESU 17 Tech Center",
+     "lon": "-99.8454638",
+     "org": "Network Nebraska - ESU 17"
     },
     {
      "dhash": "073ab8ad51ae32af",
@@ -20672,9 +20847,9 @@
     },
     {
      "dhash": "4d651e78c8f6c65c",
-     "lat": "40.8419115",
+     "lat": "40.8183268",
      "loc": "CZ Biohub NY",
-     "lon": "-73.9421392",
+     "lon": "-73.9578409",
      "org": "The Chan Zuckerberg Biohub, Inc."
     },
     {
@@ -28970,9 +29145,9 @@
      "org": "State of Utah Department of Technology Services"
     },
     {
-     "dhash": "7032b531dc1bf37c",
+     "dhash": "66c49eac730b0db8",
      "lat": "38.5738642",
-     "loc": "Assessor&#8217;s Office",
+     "loc": "Assessor&#226;&#8364;&#8482;s Office",
      "lon": "-109.548162",
      "org": "State of Utah Department of Technology Services"
     },
@@ -32071,7 +32246,7 @@
   "wi": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
    "boundary_sha256": "1af4adfe19df8bf0ce15969e61ff5044b6e6a50f2900f99f103d6f55a0076cde",
-   "count": 210,
+   "count": 217,
    "name": "Wisconsin",
    "placemarks": [
     {
@@ -33517,6 +33692,48 @@
      "org": "Winding Rivers Library System"
     },
     {
+     "dhash": "9f17c3ec863c1f98",
+     "lat": "43.969504",
+     "loc": "Berlin Public Library",
+     "lon": "-88.9476238",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "6a4a1bc023c01273",
+     "lat": "43.5998292",
+     "loc": "Campbellsport Public Library",
+     "lon": "-88.2760523",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "1e8bdc6318d9bf99",
+     "lat": "44.2033792",
+     "loc": "Elisha D. Smith Public Library",
+     "lon": "-88.446618",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "c020562dac986dac",
+     "lat": "44.1849849",
+     "loc": "Neenah Public Library",
+     "lon": "-88.4577188",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "3d985a4ffccd48d6",
+     "lat": "44.0181164",
+     "loc": "Oshkosh Public Library",
+     "lon": "-88.5358806",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "ae66e7ac2afabc47",
+     "lat": "43.8474624",
+     "loc": "Ripon Public Library",
+     "lon": "-88.8390676",
+     "org": "Winnefox Library System"
+    },
+    {
      "dhash": "066819ebe425c4c5",
      "lat": "43.054638",
      "loc": "WiscNet Headquarters",
@@ -33524,14 +33741,21 @@
      "org": "WiscNet"
     },
     {
-     "dhash": "ac5e227012ed161a",
+     "dhash": "81ce60131dcb71b0",
+     "lat": "43.0393249",
+     "loc": "Baird Center",
+     "lon": "-87.9161189",
+     "org": "Wisconsin Center District"
+    },
+    {
+     "dhash": "bf043b60a26bd050",
      "lat": "43.0418813",
      "loc": "Miller High Life Theatre",
      "lon": "-87.9178558",
      "org": "Wisconsin Center District"
     },
     {
-     "dhash": "0d84317456faeb03",
+     "dhash": "51bdcfd0f1f387da",
      "lat": "43.0423325",
      "loc": "UW-Milwaukee Panther Arena",
      "lon": "-87.9170854",
