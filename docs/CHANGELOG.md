@@ -2,6 +2,53 @@
 
 Newest first. Each entry lists the service locations added to, removed from or moved within a region since the previous run.
 
+## 2026-11-27 06:34 UTC
+
+31 added across 4 region(s).
+
+### Connecticut — 189 → 193
+
+- **added** Easton, Redding, Region 9 — Helen Keller Middle School `(41.2479073, -73.2713761)`
+- **added** Easton, Redding, Region 9 — Joel Barlow High School `(41.3000426, -73.3389141)`
+- **added** Easton, Redding, Region 9 — Redding Elementary School `(41.3093161, -73.3858204)`
+- **added** Easton, Redding, Region 9 — Samuel Staples Elementary School `(41.2409303, -73.2902954)`
+
+### Iowa — 7 → 10
+
+- **added** University of Iowa — Growing Words Lab `(42.004572, -91.6353151)`
+- **added** University of Iowa — Iowa Lakeside Laboratory `(43.3800611, -95.1846496)`
+- **added** University of Iowa — John and Mary Pappajohn Education Center `(41.585912, -93.633023)`
+
+### Tennessee — 43 → 44
+
+- **added** Austin Peay State University — Austin Peay State University Main Campus `(36.5327176, -87.3526701)`
+
+### Wisconsin — 217 → 240
+
+- **added** Winnefox Library System — Brandon Public Library `(43.7352341, -88.7822834)`
+- **added** Winnefox Library System — Caestecker Public Library `(43.8454636, -88.9589162)`
+- **added** Winnefox Library System — Carter Memorial Library `(44.0387929, -88.7392942)`
+- **added** Winnefox Library System — Coloma Public Library `(44.0339949, -89.5228529)`
+- **added** Winnefox Library System — Endeavor Public Library `(43.7113619, -89.465095)`
+- **added** Winnefox Library System — Ethel Everhard Memorial Library `(43.8843155, -89.4925074)`
+- **added** Winnefox Library System — Hancock Public Library `(44.1322535, -89.523322)`
+- **added** Winnefox Library System — Leon-Saxeville Library `(44.1491937, -89.0774688)`
+- **added** Winnefox Library System — Markesan Public Library `(43.7079811, -88.9879593)`
+- **added** Winnefox Library System — Mill Pond Public Library `(43.6946349, -89.1279846)`
+- **added** Winnefox Library System — Montello Public Library `(43.7822825, -89.3259182)`
+- **added** Winnefox Library System — Neshkoro Public Library `(43.9625884, -89.2183931)`
+- **added** Winnefox Library System — Oakfield Public Library `(43.683852, -88.547877)`
+- **added** Winnefox Library System — Oxford Public Library `(43.7807438, -89.5729365)`
+- **added** Winnefox Library System — Packwaukee Public Library `(43.7656115, -89.4586086)`
+- **added** Winnefox Library System — Patterson Memorial Public Library `(44.1779939, -89.2475388)`
+- **added** Winnefox Library System — Plainfield Public Library `(44.2129894, -89.4921209)`
+- **added** Winnefox Library System — Poy Sippi Public Library `(44.1358539, -88.9945074)`
+- **added** Winnefox Library System — Princeton Public Library `(43.8501766, -89.1282911)`
+- **added** Winnefox Library System — Redgranite Public Library `(44.0435556, -89.1026664)`
+- **added** Winnefox Library System — Spillman Public Library `(43.8088478, -88.4813691)`
+- **added** Winnefox Library System — Wautoma Public Library `(44.0756433, -89.2917607)`
+- **added** Winnefox Library System — Winneconne Public Library `(44.10989, -88.7137402)`
+
 ## 2026-11-26 06:34 UTC
 
 43 added, 11 removed, 1 moved across 12 region(s).

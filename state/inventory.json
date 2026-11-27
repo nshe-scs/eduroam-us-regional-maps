@@ -1,5 +1,5 @@
 {
- "last_changed": "2026-11-26",
+ "last_changed": "2026-11-27",
  "regions": {
   "ak": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
@@ -2439,7 +2439,7 @@
   "ct": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
    "boundary_sha256": "aea0b919e351b7e5bc2b03586d5784e33d9201d8bbc96c1957e2c16f59d6ec4a",
-   "count": 189,
+   "count": 193,
    "name": "Connecticut",
    "placemarks": [
     {
@@ -2982,10 +2982,38 @@
      "org": "Easton, Redding, Region 9"
     },
     {
+     "dhash": "4912b6747d3b341e",
+     "lat": "41.2479073",
+     "loc": "Helen Keller Middle School",
+     "lon": "-73.2713761",
+     "org": "Easton, Redding, Region 9"
+    },
+    {
+     "dhash": "3f0e0773b324f12c",
+     "lat": "41.3000426",
+     "loc": "Joel Barlow High School",
+     "lon": "-73.3389141",
+     "org": "Easton, Redding, Region 9"
+    },
+    {
      "dhash": "00b879265dc75515",
      "lat": "41.3055169",
      "loc": "John Read Middle School",
      "lon": "-73.401906",
+     "org": "Easton, Redding, Region 9"
+    },
+    {
+     "dhash": "c717a8bf0b0e3afa",
+     "lat": "41.3093161",
+     "loc": "Redding Elementary School",
+     "lon": "-73.3858204",
+     "org": "Easton, Redding, Region 9"
+    },
+    {
+     "dhash": "4b03b03fb8202bf9",
+     "lat": "41.2409303",
+     "loc": "Samuel Staples Elementary School",
+     "lon": "-73.2902954",
      "org": "Easton, Redding, Region 9"
     },
     {
@@ -5693,7 +5721,7 @@
   "ia": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
    "boundary_sha256": "05cd3c0d68ab5a26f6d7c76325b2126aab49c92708df88507bd6f42f32d57855",
-   "count": 7,
+   "count": 10,
    "name": "Iowa",
    "placemarks": [
     {
@@ -5725,10 +5753,31 @@
      "org": "Iowa State University"
     },
     {
+     "dhash": "148ca076d7958b40",
+     "lat": "42.004572",
+     "loc": "Growing Words Lab",
+     "lon": "-91.6353151",
+     "org": "University of Iowa"
+    },
+    {
+     "dhash": "71479b4dde755eb6",
+     "lat": "43.3800611",
+     "loc": "Iowa Lakeside Laboratory",
+     "lon": "-95.1846496",
+     "org": "University of Iowa"
+    },
+    {
      "dhash": "c4902a75f2270ae5",
      "lat": "41.6592255",
      "loc": "ITS Help Desk",
      "lon": "-91.535692",
+     "org": "University of Iowa"
+    },
+    {
+     "dhash": "a45a5309a6ff440a",
+     "lat": "41.585912",
+     "loc": "John and Mary Pappajohn Education Center",
+     "lon": "-93.633023",
      "org": "University of Iowa"
     },
     {
@@ -23616,7 +23665,7 @@
   "tn": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
    "boundary_sha256": "05626cc3da0223a0d0c8a5ab92d8dbc32d78b9dd8a9054a051854a16f227616a",
-   "count": 43,
+   "count": 44,
    "name": "Tennessee",
    "placemarks": [
     {
@@ -23632,6 +23681,13 @@
      "loc": "Vogelzang",
      "lon": "-83.9599367",
      "org": "ANYROAM - Philippe"
+    },
+    {
+     "dhash": "1e07dea6e1e5bb90",
+     "lat": "36.5327176",
+     "loc": "Austin Peay State University Main Campus",
+     "lon": "-87.3526701",
+     "org": "Austin Peay State University"
     },
     {
      "dhash": "b992f0df8d4be21a",
@@ -32246,7 +32302,7 @@
   "wi": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
    "boundary_sha256": "1af4adfe19df8bf0ce15969e61ff5044b6e6a50f2900f99f103d6f55a0076cde",
-   "count": 217,
+   "count": 240,
    "name": "Wisconsin",
    "placemarks": [
     {
@@ -33699,10 +33755,38 @@
      "org": "Winnefox Library System"
     },
     {
+     "dhash": "8ebb44173322af30",
+     "lat": "43.7352341",
+     "loc": "Brandon Public Library",
+     "lon": "-88.7822834",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "ac3e75db83747c3b",
+     "lat": "43.8454636",
+     "loc": "Caestecker Public Library",
+     "lon": "-88.9589162",
+     "org": "Winnefox Library System"
+    },
+    {
      "dhash": "6a4a1bc023c01273",
      "lat": "43.5998292",
      "loc": "Campbellsport Public Library",
      "lon": "-88.2760523",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "ddab23f819b0c3fd",
+     "lat": "44.0387929",
+     "loc": "Carter Memorial Library",
+     "lon": "-88.7392942",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "17818f039c68a2f6",
+     "lat": "44.0339949",
+     "loc": "Coloma Public Library",
+     "lon": "-89.5228529",
      "org": "Winnefox Library System"
     },
     {
@@ -33713,17 +33797,129 @@
      "org": "Winnefox Library System"
     },
     {
-     "dhash": "c020562dac986dac",
+     "dhash": "9eacbb184b67a323",
+     "lat": "43.7113619",
+     "loc": "Endeavor Public Library",
+     "lon": "-89.465095",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "910db19bb3c8901c",
+     "lat": "43.8843155",
+     "loc": "Ethel Everhard Memorial Library",
+     "lon": "-89.4925074",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "613ef3ec99541f00",
+     "lat": "44.1322535",
+     "loc": "Hancock Public Library",
+     "lon": "-89.523322",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "cfd538b8f3aa1fec",
+     "lat": "44.1491937",
+     "loc": "Leon-Saxeville Library",
+     "lon": "-89.0774688",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "704d04b45f9236ab",
+     "lat": "43.7079811",
+     "loc": "Markesan Public Library",
+     "lon": "-88.9879593",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "d4179347cceb8fe0",
+     "lat": "43.6946349",
+     "loc": "Mill Pond Public Library",
+     "lon": "-89.1279846",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "b55bf3ce8599fddf",
+     "lat": "43.7822825",
+     "loc": "Montello Public Library",
+     "lon": "-89.3259182",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "eed21dc4af31fbae",
      "lat": "44.1849849",
      "loc": "Neenah Public Library",
      "lon": "-88.4577188",
      "org": "Winnefox Library System"
     },
     {
-     "dhash": "3d985a4ffccd48d6",
+     "dhash": "c08b2308a05b68d5",
+     "lat": "43.9625884",
+     "loc": "Neshkoro Public Library",
+     "lon": "-89.2183931",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "4d09e18020a51a30",
+     "lat": "43.683852",
+     "loc": "Oakfield Public Library",
+     "lon": "-88.547877",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "fc719344295d23d1",
      "lat": "44.0181164",
      "loc": "Oshkosh Public Library",
      "lon": "-88.5358806",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "ae36bac2bf7cb0e8",
+     "lat": "43.7807438",
+     "loc": "Oxford Public Library",
+     "lon": "-89.5729365",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "9578e4fd3e9990d9",
+     "lat": "43.7656115",
+     "loc": "Packwaukee Public Library",
+     "lon": "-89.4586086",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "39cb084e25878ed9",
+     "lat": "44.1779939",
+     "loc": "Patterson Memorial Public Library",
+     "lon": "-89.2475388",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "39b08fc5b5b71cdd",
+     "lat": "44.2129894",
+     "loc": "Plainfield Public Library",
+     "lon": "-89.4921209",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "fbebf23b1c2e7bb5",
+     "lat": "44.1358539",
+     "loc": "Poy Sippi Public Library",
+     "lon": "-88.9945074",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "69d4fa8cc8b57664",
+     "lat": "43.8501766",
+     "loc": "Princeton Public Library",
+     "lon": "-89.1282911",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "96bde9c2c77412e8",
+     "lat": "44.0435556",
+     "loc": "Redgranite Public Library",
+     "lon": "-89.1026664",
      "org": "Winnefox Library System"
     },
     {
@@ -33731,6 +33927,27 @@
      "lat": "43.8474624",
      "loc": "Ripon Public Library",
      "lon": "-88.8390676",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "963eebc1b5e98226",
+     "lat": "43.8088478",
+     "loc": "Spillman Public Library",
+     "lon": "-88.4813691",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "51035c16079bc3aa",
+     "lat": "44.0756433",
+     "loc": "Wautoma Public Library",
+     "lon": "-89.2917607",
+     "org": "Winnefox Library System"
+    },
+    {
+     "dhash": "1dbcc531d8d84c3c",
+     "lat": "44.10989",
+     "loc": "Winneconne Public Library",
+     "lon": "-88.7137402",
      "org": "Winnefox Library System"
     },
     {
