@@ -12,8 +12,8 @@ Source: the public eduroam location database at [monitor.eduroam.org](https://mo
 | 2 | Michigan | 518 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_mi.kml) |
 | 3 | Nebraska | 366 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_ne.kml) |
 | 4 | Nevada | 365 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_nv.kml) |
-| 5 | Wisconsin | 240 | +23 | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_wi.kml) |
-| 6 | Connecticut | 193 | +4 | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_ct.kml) |
+| 5 | Wisconsin | 240 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_wi.kml) |
+| 6 | Connecticut | 193 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_ct.kml) |
 | 7 | California | 191 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_ca.kml) |
 | 8 | New York | 164 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_ny.kml) |
 | 9 | Pennsylvania | 148 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_pa.kml) |
@@ -30,7 +30,7 @@ Source: the public eduroam location database at [monitor.eduroam.org](https://mo
 | 20 | Ohio | 73 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_oh.kml) |
 | 21 | Georgia | 63 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_ga.kml) |
 | 22 | Delaware | 53 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_de.kml) |
-| 23 | Tennessee | 44 | +1 | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_tn.kml) |
+| 23 | Tennessee | 44 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_tn.kml) |
 | 24 | Illinois | 40 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_il.kml) |
 | 25 | Indiana | 38 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_in.kml) |
 | 26 | New Jersey | 37 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_nj.kml) |
@@ -50,7 +50,7 @@ Source: the public eduroam location database at [monitor.eduroam.org](https://mo
 | 39 | New Hampshire | 14 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_nh.kml) |
 | 41 | Alabama | 12 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_al.kml) |
 | 41 | Kansas | 12 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_ks.kml) |
-| 43 | Iowa | 10 | +3 | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_ia.kml) |
+| 43 | Iowa | 10 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_ia.kml) |
 | 44 | Montana | 9 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_mt.kml) |
 | 44 | North Dakota | 9 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_nd.kml) |
 | 44 | Rhode Island | 9 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_ri.kml) |
