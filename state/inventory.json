@@ -1,5 +1,5 @@
 {
- "last_changed": "2026-11-27",
+ "last_changed": "2026-12-02",
  "regions": {
   "ak": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
@@ -2439,7 +2439,7 @@
   "ct": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
    "boundary_sha256": "aea0b919e351b7e5bc2b03586d5784e33d9201d8bbc96c1957e2c16f59d6ec4a",
-   "count": 193,
+   "count": 194,
    "name": "Connecticut",
    "placemarks": [
     {
@@ -3071,6 +3071,13 @@
      "loc": "HPL - Ropkins Library",
      "lon": "-72.6758313",
      "org": "Hartford Public Library"
+    },
+    {
+     "dhash": "ab1522d4661c333b",
+     "lat": "41.8088429",
+     "loc": "Killingly Public Library",
+     "lon": "-71.8778514",
+     "org": "Killingly Public Library"
     },
     {
      "dhash": "4a030d3c3aacda20",
@@ -11430,7 +11437,7 @@
   "mn": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
    "boundary_sha256": "6bb2d92d1ac7300a8611b159559b5219da593f87d55073cdd99ed57d6a7fcf65",
-   "count": 143,
+   "count": 145,
    "name": "Minnesota",
    "placemarks": [
     {
@@ -11637,31 +11644,10 @@
      "org": "Minnesota State Colleges and Universities"
     },
     {
-     "dhash": "ef7fead9dbec04f8",
-     "lat": "46.827643",
-     "loc": "M State - Detroit Lakes Campus",
-     "lon": "-95.832655",
-     "org": "Minnesota State Colleges and Universities"
-    },
-    {
-     "dhash": "791b29c2c65d5de1",
-     "lat": "46.2891802",
-     "loc": "M State - Fergus Falls Campus",
-     "lon": "-96.09732",
-     "org": "Minnesota State Colleges and Universities"
-    },
-    {
-     "dhash": "b85d29627304495d",
-     "lat": "46.848948",
-     "loc": "M State - Moorhead Campus",
-     "lon": "-96.749853",
-     "org": "Minnesota State Colleges and Universities"
-    },
-    {
-     "dhash": "fee0fe625be4bd13",
-     "lat": "46.440586",
-     "loc": "M State - Wadena Campus",
-     "lon": "-95.1449408",
+     "dhash": "627e05ba06414235",
+     "lat": "46.7845188",
+     "loc": "Lake Superior College",
+     "lon": "-92.1445942",
      "org": "Minnesota State Colleges and Universities"
     },
     {
@@ -11714,6 +11700,34 @@
      "org": "Minnesota State Colleges and Universities"
     },
     {
+     "dhash": "0ade0371399fa736",
+     "lat": "46.827643",
+     "loc": "Minnesota State Community and Technical College - Detroit Lakes Campus",
+     "lon": "-95.832655",
+     "org": "Minnesota State Colleges and Universities"
+    },
+    {
+     "dhash": "a56b37d35f07d5c3",
+     "lat": "46.2891802",
+     "loc": "Minnesota State Community and Technical College - Fergus Falls Campus",
+     "lon": "-96.09732",
+     "org": "Minnesota State Colleges and Universities"
+    },
+    {
+     "dhash": "95d77b94859d717e",
+     "lat": "46.848948",
+     "loc": "Minnesota State Community and Technical College - Moorhead Campus",
+     "lon": "-96.749853",
+     "org": "Minnesota State Colleges and Universities"
+    },
+    {
+     "dhash": "791db672e4db252c",
+     "lat": "46.440586",
+     "loc": "Minnesota State Community and Technical College - Wadena Campus",
+     "lon": "-95.1449408",
+     "org": "Minnesota State Colleges and Universities"
+    },
+    {
      "dhash": "77bdccf30ce823f7",
      "lat": "44.807983",
      "loc": "Minnesota State System Office - Granite Falls office",
@@ -11739,6 +11753,13 @@
      "lat": "44.8071883",
      "loc": "Minnesota West - Granite Falls Campus",
      "lon": "-95.5597687",
+     "org": "Minnesota State Colleges and Universities"
+    },
+    {
+     "dhash": "e3e7fb274ed58c22",
+     "lat": "43.6214961",
+     "loc": "Minnesota West - Jackson Campus",
+     "lon": "-95.0028816",
      "org": "Minnesota State Colleges and Universities"
     },
     {
@@ -11798,6 +11819,13 @@
      "org": "Minnesota State Colleges and Universities"
     },
     {
+     "dhash": "be36543acf459581",
+     "lat": "45.5789637",
+     "loc": "Saint Cloud Technical and Community College",
+     "lon": "-94.1763079",
+     "org": "Minnesota State Colleges and Universities"
+    },
+    {
      "dhash": "27f9c4792cc83bc2",
      "lat": "44.949298",
      "loc": "Saint Paul College",
@@ -11823,13 +11851,6 @@
      "lat": "44.4560884",
      "loc": "Southwest Minnesota State University",
      "lon": "-95.759773",
-     "org": "Minnesota State Colleges and Universities"
-    },
-    {
-     "dhash": "78775eebd4795582",
-     "lat": "45.5789637",
-     "loc": "St. Cloud Technical &amp; Community College",
-     "lon": "-94.1763079",
      "org": "Minnesota State Colleges and Universities"
     },
     {

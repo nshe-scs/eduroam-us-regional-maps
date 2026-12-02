@@ -2,6 +2,29 @@
 
 Newest first. Each entry lists the service locations added to, removed from or moved within a region since the previous run.
 
+## 2026-12-02 06:45 UTC
+
+8 added, 5 removed across 2 region(s).
+
+### Connecticut — 193 → 194
+
+- **added** Killingly Public Library — Killingly Public Library `(41.8088429, -71.8778514)`
+
+### Minnesota — 143 → 145
+
+- **added** Minnesota State Colleges and Universities — Lake Superior College `(46.7845188, -92.1445942)`
+- **added** Minnesota State Colleges and Universities — Minnesota State Community and Technical College - Detroit Lakes Campus `(46.827643, -95.832655)`
+- **added** Minnesota State Colleges and Universities — Minnesota State Community and Technical College - Fergus Falls Campus `(46.2891802, -96.09732)`
+- **added** Minnesota State Colleges and Universities — Minnesota State Community and Technical College - Moorhead Campus `(46.848948, -96.749853)`
+- **added** Minnesota State Colleges and Universities — Minnesota State Community and Technical College - Wadena Campus `(46.440586, -95.1449408)`
+- **added** Minnesota State Colleges and Universities — Minnesota West - Jackson Campus `(43.6214961, -95.0028816)`
+- **added** Minnesota State Colleges and Universities — Saint Cloud Technical and Community College `(45.5789637, -94.1763079)`
+- **removed** Minnesota State Colleges and Universities — M State - Detroit Lakes Campus `(46.827643, -95.832655)`
+- **removed** Minnesota State Colleges and Universities — M State - Fergus Falls Campus `(46.2891802, -96.09732)`
+- **removed** Minnesota State Colleges and Universities — M State - Moorhead Campus `(46.848948, -96.749853)`
+- **removed** Minnesota State Colleges and Universities — M State - Wadena Campus `(46.440586, -95.1449408)`
+- **removed** Minnesota State Colleges and Universities — St. Cloud Technical &amp; Community College `(45.5789637, -94.1763079)`
+
 ## 2026-11-27 06:34 UTC
 
 31 added across 4 region(s).
