@@ -2,6 +2,32 @@
 
 Newest first. Each entry lists the service locations added to, removed from or moved within a region since the previous run.
 
+## 2026-12-03 06:46 UTC
+
+11 added, 1 removed, 1 moved across 3 region(s).
+
+### Connecticut — 194 → 195
+
+- **added** New Fairfield Public Schools — NFPS `(41.4596353, -73.5072188)`
+
+### Nevada — 365 → 364
+
+- **removed** Nevada Seismological Laboratory — Red Rock `(39.6232665, -119.9154617)`
+- **moved** Nevada Seismological Laboratory — Little Valley `(39.249683, -119.9526847)` → `(39.247778, -119.871944)`
+
+### Oregon — 85 → 95
+
+- **added** Dufur School District — Dufur School `(45.455131, -121.1236998)`
+- **added** North Wasco County SD — NWCSD - Bob Williams Field `(45.5919749, -121.1644317)`
+- **added** North Wasco County SD — NWCSD - Chenowith Elementary School `(45.6253074, -121.2216825)`
+- **added** North Wasco County SD — NWCSD - Colonel Wright Elementary School `(45.5971764, -121.1984792)`
+- **added** North Wasco County SD — NWCSD - District Office `(45.6256246, -121.2277573)`
+- **added** North Wasco County SD — NWCSD - Dry Hollow Elementary School `(45.5867308, -121.1726242)`
+- **added** North Wasco County SD — NWCSD - Innovations Academy `(45.6253429, -121.2253812)`
+- **added** North Wasco County SD — NWCSD - The Dalles High School `(45.5962279, -121.1882039)`
+- **added** North Wasco County SD — NWCSD - The Dalles Middle School `(45.5922668, -121.1755977)`
+- **added** North Wasco County SD — NWCSD - Transportation Office `(45.6128481, -121.2057897)`
+
 ## 2026-12-02 06:45 UTC
 
 8 added, 5 removed across 2 region(s).

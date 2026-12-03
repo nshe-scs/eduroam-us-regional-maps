@@ -1,5 +1,5 @@
 {
- "last_changed": "2026-12-02",
+ "last_changed": "2026-12-03",
  "regions": {
   "ak": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
@@ -2439,7 +2439,7 @@
   "ct": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
    "boundary_sha256": "aea0b919e351b7e5bc2b03586d5784e33d9201d8bbc96c1957e2c16f59d6ec4a",
-   "count": 194,
+   "count": 195,
    "name": "Connecticut",
    "placemarks": [
     {
@@ -3106,6 +3106,13 @@
      "loc": "Middletown High School",
      "lon": "-72.6794186",
      "org": "Middletown Public Schools"
+    },
+    {
+     "dhash": "d11006d4c343d1a1",
+     "lat": "41.4596353",
+     "loc": "NFPS",
+     "lon": "-73.5072188",
+     "org": "New Fairfield Public Schools"
     },
     {
      "dhash": "1abd15ce044273c8",
@@ -17306,7 +17313,7 @@
   "nv": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
    "boundary_sha256": "3b4962750295678e6c69717ad548999a9c040f6b2bb1b7bca2a945461b26bfc9",
-   "count": 365,
+   "count": 364,
    "name": "Nevada",
    "placemarks": [
     {
@@ -18389,16 +18396,9 @@
     },
     {
      "dhash": "3feb4bf49b648c74",
-     "lat": "39.249683",
+     "lat": "39.247778",
      "loc": "Little Valley",
-     "lon": "-119.9526847",
-     "org": "Nevada Seismological Laboratory"
-    },
-    {
-     "dhash": "22bc5c646a119428",
-     "lat": "39.6232665",
-     "loc": "Red Rock",
-     "lon": "-119.9154617",
+     "lon": "-119.871944",
      "org": "Nevada Seismological Laboratory"
     },
     {
@@ -21692,7 +21692,7 @@
   "or": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
    "boundary_sha256": "133ce13e60b38992c46d3808a2e68165ecb8c4f1e047c908153204381b9ae675",
-   "count": 85,
+   "count": 95,
    "name": "Oregon",
    "placemarks": [
     {
@@ -21708,6 +21708,13 @@
      "loc": "Portland VA Medical Center",
      "lon": "-122.683529",
      "org": "Department of Veterans Affairs"
+    },
+    {
+     "dhash": "40fb82f2c9cef17f",
+     "lat": "45.455131",
+     "loc": "Dufur School",
+     "lon": "-121.1236998",
+     "org": "Dufur School District"
     },
     {
      "dhash": "beaaef0733e051eb",
@@ -21757,6 +21764,69 @@
      "loc": "Lane ESD Westmorland Campus",
      "lon": "-123.126822",
      "org": "Lane ESD"
+    },
+    {
+     "dhash": "d5f72ad797108e11",
+     "lat": "45.5919749",
+     "loc": "NWCSD - Bob Williams Field",
+     "lon": "-121.1644317",
+     "org": "North Wasco County SD"
+    },
+    {
+     "dhash": "2a8933799342bec2",
+     "lat": "45.6253074",
+     "loc": "NWCSD - Chenowith Elementary School",
+     "lon": "-121.2216825",
+     "org": "North Wasco County SD"
+    },
+    {
+     "dhash": "79caa78bdfbb5592",
+     "lat": "45.5971764",
+     "loc": "NWCSD - Colonel Wright Elementary School",
+     "lon": "-121.1984792",
+     "org": "North Wasco County SD"
+    },
+    {
+     "dhash": "a79cf5514679aed2",
+     "lat": "45.6256246",
+     "loc": "NWCSD - District Office",
+     "lon": "-121.2277573",
+     "org": "North Wasco County SD"
+    },
+    {
+     "dhash": "d06b8f2848931c30",
+     "lat": "45.5867308",
+     "loc": "NWCSD - Dry Hollow Elementary School",
+     "lon": "-121.1726242",
+     "org": "North Wasco County SD"
+    },
+    {
+     "dhash": "37483da55203f50e",
+     "lat": "45.6253429",
+     "loc": "NWCSD - Innovations Academy",
+     "lon": "-121.2253812",
+     "org": "North Wasco County SD"
+    },
+    {
+     "dhash": "67d2eeabf425b0b0",
+     "lat": "45.5962279",
+     "loc": "NWCSD - The Dalles High School",
+     "lon": "-121.1882039",
+     "org": "North Wasco County SD"
+    },
+    {
+     "dhash": "2b78012f7348f392",
+     "lat": "45.5922668",
+     "loc": "NWCSD - The Dalles Middle School",
+     "lon": "-121.1755977",
+     "org": "North Wasco County SD"
+    },
+    {
+     "dhash": "01d6332062bc8ae1",
+     "lat": "45.6128481",
+     "loc": "NWCSD - Transportation Office",
+     "lon": "-121.2057897",
+     "org": "North Wasco County SD"
     },
     {
      "dhash": "67742b774887e789",
