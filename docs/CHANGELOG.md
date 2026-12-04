@@ -2,6 +2,14 @@
 
 Newest first. Each entry lists the service locations added to, removed from or moved within a region since the previous run.
 
+## 2026-12-04 06:33 UTC
+
+1 added across 1 region(s).
+
+### Illinois — 40 → 41
+
+- **added** Elmhurst University — Elmhurst University `(41.8956838, -87.9454624)`
+
 ## 2026-12-03 06:46 UTC
 
 11 added, 1 removed, 1 moved across 3 region(s).

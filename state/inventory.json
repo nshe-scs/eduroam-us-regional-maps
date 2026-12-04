@@ -1,5 +1,5 @@
 {
- "last_changed": "2026-12-03",
+ "last_changed": "2026-12-04",
  "regions": {
   "ak": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
@@ -6017,7 +6017,7 @@
   "il": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
    "boundary_sha256": "a1999105425d44983d6be8876f16c0985da923c449496ecf01ee40cce5da05f9",
-   "count": 40,
+   "count": 41,
    "name": "Illinois",
    "placemarks": [
     {
@@ -6110,6 +6110,13 @@
      "loc": "Main Campus",
      "lon": "-87.6554531",
      "org": "DePaul University"
+    },
+    {
+     "dhash": "af214f40dcdd1d33",
+     "lat": "41.8956838",
+     "loc": "Elmhurst University",
+     "lon": "-87.9454624",
+     "org": "Elmhurst University"
     },
     {
      "dhash": "b4c19e681f961f5b",
