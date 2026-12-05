@@ -258,77 +258,77 @@
     </Placemark>
     <Placemark>
       <name>Maricopa County Community College District</name>
-      <description><![CDATA[<b>Name:</b> Chandler Gilbert Community College<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA3+WPA2+WPA<br><b>AP:</b> 163<br>]]></description>
+      <description><![CDATA[<b>Name:</b> Chandler-Gilbert Community College - Pecos Campus<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA2 + WPA3<br><b>AP:</b> 163<br>]]></description>
       <Point>
-        <coordinates>-111.7958913,33.2933427,0</coordinates>
+        <coordinates>-111.7965398,33.2932869,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
       <name>Maricopa County Community College District</name>
-      <description><![CDATA[<b>Name:</b> District Office<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA3+WPA2+WPA<br><b>AP:</b> 64<br>]]></description>
+      <description><![CDATA[<b>Name:</b> Estrella Mountain Community College - Main Campus<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA3+WPA2+WPA<br><b>AP:</b> 167<br>]]></description>
       <Point>
-        <coordinates>-111.9758169,33.4130032,0</coordinates>
+        <coordinates>-112.3449534,33.4814533,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
       <name>Maricopa County Community College District</name>
-      <description><![CDATA[<b>Name:</b> Estrella Mountain Community College<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA3+WPA2+WPA<br><b>AP:</b> 167<br>]]></description>
-      <Point>
-        <coordinates>-112.3434611,33.4804594,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>Maricopa County Community College District</name>
-      <description><![CDATA[<b>Name:</b> GateWay Community College<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA3+WPA2+WPA<br><b>AP:</b> 260<br>]]></description>
+      <description><![CDATA[<b>Name:</b> GateWay Community College - Washington Campus<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA2 + WPA3<br><b>AP:</b> 260<br>]]></description>
       <Point>
         <coordinates>-111.9968639,33.4507462,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
       <name>Maricopa County Community College District</name>
-      <description><![CDATA[<b>Name:</b> Glendale Community College<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA3+WPA2+WPA<br><b>AP:</b> 235<br>]]></description>
+      <description><![CDATA[<b>Name:</b> Glendale Community College - Main Campus<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA3+WPA2+WPA<br><b>AP:</b> 235<br>]]></description>
       <Point>
-        <coordinates>-112.1908271,33.5694333,0</coordinates>
+        <coordinates>-112.1894943,33.5719666,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
       <name>Maricopa County Community College District</name>
-      <description><![CDATA[<b>Name:</b> Mesa Community College<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA3+WPA2+WPA<br><b>AP:</b> 166<br>]]></description>
+      <description><![CDATA[<b>Name:</b> Maricopa Community Colleges - District Office<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA2<br><b>AP:</b> 94<br>]]></description>
       <Point>
-        <coordinates>-111.8719964,33.3916488,0</coordinates>
+        <coordinates>-111.9651631,33.3377692,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
       <name>Maricopa County Community College District</name>
-      <description><![CDATA[<b>Name:</b> Paradise Valley Community College<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA3+WPA2+WPA<br><b>AP:</b> 200<br>]]></description>
+      <description><![CDATA[<b>Name:</b> Mesa Community College - Southern and Dobson Campus<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA3+WPA2+WPA<br><b>AP:</b> 166<br>]]></description>
       <Point>
-        <coordinates>-112.0107974,33.6515443,0</coordinates>
+        <coordinates>-111.869698,33.3906212,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
       <name>Maricopa County Community College District</name>
-      <description><![CDATA[<b>Name:</b> Phoenix College - Main Office<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA3+WPA2+WPA<br><b>AP:</b> 351<br>]]></description>
+      <description><![CDATA[<b>Name:</b> Paradise Valley Community College - Union Hills Campus<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA3+WPA2+WPA<br><b>AP:</b> 200<br>]]></description>
       <Point>
-        <coordinates>-112.0906723,33.4814939,0</coordinates>
+        <coordinates>-112.0103765,33.6513589,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
       <name>Maricopa County Community College District</name>
-      <description><![CDATA[<b>Name:</b> Rio Salado Community College<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA3+WPA2+WPA<br><b>AP:</b> 93<br>]]></description>
+      <description><![CDATA[<b>Name:</b> Phoenix College - Main Campus<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA2 + WPA3<br><b>AP:</b> 351<br>]]></description>
+      <Point>
+        <coordinates>-112.0883592,33.4831749,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Maricopa County Community College District</name>
+      <description><![CDATA[<b>Name:</b> Rio Salado College - Tempe Campus<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA3+WPA2+WPA<br><b>AP:</b> 93<br>]]></description>
       <Point>
         <coordinates>-111.9746991,33.4130438,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
       <name>Maricopa County Community College District</name>
-      <description><![CDATA[<b>Name:</b> Scottsdale Community College<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA2+WPA<br><b>AP:</b> 253<br>]]></description>
+      <description><![CDATA[<b>Name:</b> Scottsdale Community College - Main Campus<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA2+WPA<br><b>AP:</b> 253<br>]]></description>
       <Point>
-        <coordinates>-111.8828774,33.5129962,0</coordinates>
+        <coordinates>-111.8793709,33.5156809,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
       <name>Maricopa County Community College District</name>
-      <description><![CDATA[<b>Name:</b> South Mountain Community College<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA3+WPA2+WPA<br><b>AP:</b> 149<br>]]></description>
+      <description><![CDATA[<b>Name:</b> South Mountain Community College - Main Campus<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA3+WPA2+WPA<br><b>AP:</b> 149<br>]]></description>
       <Point>
         <coordinates>-112.0342233,33.3832378,0</coordinates>
       </Point>

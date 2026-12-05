@@ -2,7 +2,7 @@
 
 **4,833** eduroam service locations across **52** regions.
 
-Data last changed: 2026-12-04
+Data last changed: 2026-12-05
 
 Source: the public eduroam location database at [monitor.eduroam.org](https://monitor.eduroam.org/kml/us.kml).
 
@@ -31,7 +31,7 @@ Source: the public eduroam location database at [monitor.eduroam.org](https://mo
 | 21 | Georgia | 63 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_ga.kml) |
 | 22 | Delaware | 53 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_de.kml) |
 | 23 | Tennessee | 44 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_tn.kml) |
-| 24 | Illinois | 41 | +1 | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_il.kml) |
+| 24 | Illinois | 41 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_il.kml) |
 | 25 | Indiana | 38 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_in.kml) |
 | 26 | New Jersey | 37 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_nj.kml) |
 | 27 | Idaho | 28 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_id.kml) |

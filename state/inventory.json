@@ -1,5 +1,5 @@
 {
- "last_changed": "2026-12-04",
+ "last_changed": "2026-12-05",
  "regions": {
   "ak": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
@@ -550,79 +550,79 @@
      "org": "Lowell Observatory"
     },
     {
-     "dhash": "874fbfff92629bea",
-     "lat": "33.2933427",
-     "loc": "Chandler Gilbert Community College",
-     "lon": "-111.7958913",
+     "dhash": "e5da1b2145659bc9",
+     "lat": "33.2932869",
+     "loc": "Chandler-Gilbert Community College - Pecos Campus",
+     "lon": "-111.7965398",
      "org": "Maricopa County Community College District"
     },
     {
-     "dhash": "27148e0075086654",
-     "lat": "33.4130032",
-     "loc": "District Office",
-     "lon": "-111.9758169",
+     "dhash": "e0bfca7cb7360729",
+     "lat": "33.4814533",
+     "loc": "Estrella Mountain Community College - Main Campus",
+     "lon": "-112.3449534",
      "org": "Maricopa County Community College District"
     },
     {
-     "dhash": "145d533e07185ef3",
-     "lat": "33.4804594",
-     "loc": "Estrella Mountain Community College",
-     "lon": "-112.3434611",
-     "org": "Maricopa County Community College District"
-    },
-    {
-     "dhash": "9e09cb384252ab06",
+     "dhash": "d6e64a9aacc1e324",
      "lat": "33.4507462",
-     "loc": "GateWay Community College",
+     "loc": "GateWay Community College - Washington Campus",
      "lon": "-111.9968639",
      "org": "Maricopa County Community College District"
     },
     {
-     "dhash": "1058c6af8b5adc10",
-     "lat": "33.5694333",
-     "loc": "Glendale Community College",
-     "lon": "-112.1908271",
+     "dhash": "591db9c9d628ad6a",
+     "lat": "33.5719666",
+     "loc": "Glendale Community College - Main Campus",
+     "lon": "-112.1894943",
      "org": "Maricopa County Community College District"
     },
     {
-     "dhash": "ffa7dc588713dd1e",
-     "lat": "33.3916488",
-     "loc": "Mesa Community College",
-     "lon": "-111.8719964",
+     "dhash": "a282865bcc9abd83",
+     "lat": "33.3377692",
+     "loc": "Maricopa Community Colleges - District Office",
+     "lon": "-111.9651631",
      "org": "Maricopa County Community College District"
     },
     {
-     "dhash": "48ce0edd2bbbc47a",
-     "lat": "33.6515443",
-     "loc": "Paradise Valley Community College",
-     "lon": "-112.0107974",
+     "dhash": "75d11305d77f706e",
+     "lat": "33.3906212",
+     "loc": "Mesa Community College - Southern and Dobson Campus",
+     "lon": "-111.869698",
      "org": "Maricopa County Community College District"
     },
     {
-     "dhash": "d0bb2b7f46fddf9d",
-     "lat": "33.4814939",
-     "loc": "Phoenix College - Main Office",
-     "lon": "-112.0906723",
+     "dhash": "53fa84a69fb1fdcc",
+     "lat": "33.6513589",
+     "loc": "Paradise Valley Community College - Union Hills Campus",
+     "lon": "-112.0103765",
      "org": "Maricopa County Community College District"
     },
     {
-     "dhash": "44c446bf72a37dbb",
+     "dhash": "1ae8cd61af846e84",
+     "lat": "33.4831749",
+     "loc": "Phoenix College - Main Campus",
+     "lon": "-112.0883592",
+     "org": "Maricopa County Community College District"
+    },
+    {
+     "dhash": "86f7e448ea70681b",
      "lat": "33.4130438",
-     "loc": "Rio Salado Community College",
+     "loc": "Rio Salado College - Tempe Campus",
      "lon": "-111.9746991",
      "org": "Maricopa County Community College District"
     },
     {
-     "dhash": "56aa970102503404",
-     "lat": "33.5129962",
-     "loc": "Scottsdale Community College",
-     "lon": "-111.8828774",
+     "dhash": "667c29321252f7e4",
+     "lat": "33.5156809",
+     "loc": "Scottsdale Community College - Main Campus",
+     "lon": "-111.8793709",
      "org": "Maricopa County Community College District"
     },
     {
-     "dhash": "2dc437a8c31b3497",
+     "dhash": "d71c12949a64bc14",
      "lat": "33.3832378",
-     "loc": "South Mountain Community College",
+     "loc": "South Mountain Community College - Main Campus",
      "lon": "-112.0342233",
      "org": "Maricopa County Community College District"
     },

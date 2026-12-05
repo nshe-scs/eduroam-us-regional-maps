@@ -2,6 +2,35 @@
 
 Newest first. Each entry lists the service locations added to, removed from or moved within a region since the previous run.
 
+## 2026-12-05 06:31 UTC
+
+11 added, 11 removed across 1 region(s).
+
+### Arizona — 92 → 92
+
+- **added** Maricopa County Community College District — Chandler-Gilbert Community College - Pecos Campus `(33.2932869, -111.7965398)`
+- **added** Maricopa County Community College District — Estrella Mountain Community College - Main Campus `(33.4814533, -112.3449534)`
+- **added** Maricopa County Community College District — GateWay Community College - Washington Campus `(33.4507462, -111.9968639)`
+- **added** Maricopa County Community College District — Glendale Community College - Main Campus `(33.5719666, -112.1894943)`
+- **added** Maricopa County Community College District — Maricopa Community Colleges - District Office `(33.3377692, -111.9651631)`
+- **added** Maricopa County Community College District — Mesa Community College - Southern and Dobson Campus `(33.3906212, -111.869698)`
+- **added** Maricopa County Community College District — Paradise Valley Community College - Union Hills Campus `(33.6513589, -112.0103765)`
+- **added** Maricopa County Community College District — Phoenix College - Main Campus `(33.4831749, -112.0883592)`
+- **added** Maricopa County Community College District — Rio Salado College - Tempe Campus `(33.4130438, -111.9746991)`
+- **added** Maricopa County Community College District — Scottsdale Community College - Main Campus `(33.5156809, -111.8793709)`
+- **added** Maricopa County Community College District — South Mountain Community College - Main Campus `(33.3832378, -112.0342233)`
+- **removed** Maricopa County Community College District — Chandler Gilbert Community College `(33.2933427, -111.7958913)`
+- **removed** Maricopa County Community College District — District Office `(33.4130032, -111.9758169)`
+- **removed** Maricopa County Community College District — Estrella Mountain Community College `(33.4804594, -112.3434611)`
+- **removed** Maricopa County Community College District — GateWay Community College `(33.4507462, -111.9968639)`
+- **removed** Maricopa County Community College District — Glendale Community College `(33.5694333, -112.1908271)`
+- **removed** Maricopa County Community College District — Mesa Community College `(33.3916488, -111.8719964)`
+- **removed** Maricopa County Community College District — Paradise Valley Community College `(33.6515443, -112.0107974)`
+- **removed** Maricopa County Community College District — Phoenix College - Main Office `(33.4814939, -112.0906723)`
+- **removed** Maricopa County Community College District — Rio Salado Community College `(33.4130438, -111.9746991)`
+- **removed** Maricopa County Community College District — Scottsdale Community College `(33.5129962, -111.8828774)`
+- **removed** Maricopa County Community College District — South Mountain Community College `(33.3832378, -112.0342233)`
+
 ## 2026-12-04 06:33 UTC
 
 1 added across 1 region(s).
