@@ -1,8 +1,8 @@
 # eduroam service locations by region
 
-**4,833** eduroam service locations across **52** regions.
+**4,834** eduroam service locations across **52** regions.
 
-Data last changed: 2026-12-05
+Data last changed: 2026-12-09
 
 Source: the public eduroam location database at [monitor.eduroam.org](https://monitor.eduroam.org/kml/us.kml).
 
@@ -14,7 +14,7 @@ Source: the public eduroam location database at [monitor.eduroam.org](https://mo
 | 4 | Nevada | 364 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_nv.kml) |
 | 5 | Wisconsin | 240 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_wi.kml) |
 | 6 | Connecticut | 195 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_ct.kml) |
-| 7 | California | 191 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_ca.kml) |
+| 7 | California | 192 | +1 | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_ca.kml) |
 | 8 | New York | 164 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_ny.kml) |
 | 9 | Pennsylvania | 148 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_pa.kml) |
 | 10 | Minnesota | 145 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_mn.kml) |

@@ -2,6 +2,14 @@
 
 Newest first. Each entry lists the service locations added to, removed from or moved within a region since the previous run.
 
+## 2026-12-09 06:40 UTC
+
+1 added across 1 region(s).
+
+### California — 191 → 192
+
+- **added** Merced College — Merced College `(37.3349232, -120.475696)`
+
 ## 2026-12-05 06:31 UTC
 
 11 added, 11 removed across 1 region(s).

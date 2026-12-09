@@ -1,5 +1,5 @@
 {
- "last_changed": "2026-12-05",
+ "last_changed": "2026-12-09",
  "regions": {
   "ak": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
@@ -946,7 +946,7 @@
   "ca": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
    "boundary_sha256": "0bb7317314af0c67329b81ee8ee28e72312a7a76640c53a1e1afe9ba09cdb77e",
-   "count": 191,
+   "count": 192,
    "name": "California",
    "placemarks": [
     {
@@ -1655,6 +1655,13 @@
      "loc": "Ukiah Campus",
      "lon": "-123.2303631",
      "org": "Mendocino-Lake Community College District D/B/A Mendocino College"
+    },
+    {
+     "dhash": "add17d46504539a2",
+     "lat": "37.3349232",
+     "loc": "Merced College",
+     "lon": "-120.475696",
+     "org": "Merced College"
     },
     {
      "dhash": "163d8f93ba86e8fb",
