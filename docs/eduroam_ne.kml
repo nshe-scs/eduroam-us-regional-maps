@@ -335,7 +335,7 @@
     </Placemark>
     <Placemark>
       <name>ESU 01 - Umo Ho Nation Public School</name>
-      <description><![CDATA[<b>Name:</b> Umo&#226;&#129;&#191;ho&#226;&#129;&#191; Nation Public School<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA2<br><b>AP:</b> 90<br>]]></description>
+      <description><![CDATA[<b>Name:</b> Umo&#8319;ho&#8319; Nation Public School<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA2<br><b>AP:</b> 90<br>]]></description>
       <Point>
         <coordinates>-96.355323,42.113191,0</coordinates>
       </Point>

@@ -1,5 +1,5 @@
 {
- "last_changed": "2026-12-09",
+ "last_changed": "2026-12-11",
  "regions": {
   "ak": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
@@ -631,7 +631,7 @@
      "lat": "33.0320282",
      "loc": "Pinal County Schools Business Services",
      "lon": "-111.3866781",
-     "org": "Mary C O\u00e2\u20ac\u2122Brien Accommodation District #90"
+     "org": "Mary C O\u2019Brien Accommodation District #90"
     },
     {
      "dhash": "57f18b1ef1abba89",
@@ -1759,7 +1759,7 @@
      "lat": "37.3351424",
      "loc": "San Jose State University",
      "lon": "-121.8812758",
-     "org": "San Jos\u00c3\u00a9 State University"
+     "org": "San Jos\u00e9 State University"
     },
     {
      "dhash": "ef5d44a8c5b0c040",
@@ -2362,7 +2362,7 @@
      "lat": "39.6048851",
      "loc": "Dobbs Farms",
      "lon": "-104.7476634",
-     "org": "Nicole\u00e2\u20ac\u2122s House"
+     "org": "Nicole\u2019s House"
     },
     {
      "dhash": "d5e09b3ee586985c",
@@ -6883,11 +6883,11 @@
   "ma": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
    "boundary_sha256": "c692e518cff3ffdb96d34da7584f6f4d873c41669dc63bffb1455c8067a1c5db",
-   "count": 86,
+   "count": 85,
    "name": "Massachusetts",
    "placemarks": [
     {
-     "dhash": "b73b2fe45798861a",
+     "dhash": "6dfdc59b921d6493",
      "lat": "42.3720919",
      "loc": "Main Campus",
      "lon": "-72.514119",
@@ -7445,13 +7445,6 @@
      "loc": "Main Campus",
      "lon": "-72.7947404",
      "org": "Westfield State University"
-    },
-    {
-     "dhash": "dddde3668885fa66",
-     "lat": "42.3634197",
-     "loc": "Whitehead Institute",
-     "lon": "-71.089366",
-     "org": "Whitehead Institute"
     },
     {
      "dhash": "f26c753924aab24c",
@@ -11202,16 +11195,16 @@
      "org": "Redford Township District Library"
     },
     {
-     "dhash": "cac072e93ad4f710",
+     "dhash": "29f78c52d9da2543",
      "lat": "42.2645855",
-     "loc": "Ann Visger Preparatory Academy (PreK&#226;&#8364;&#8220;5)",
+     "loc": "Ann Visger Preparatory Academy (PreK&#8211;5)",
      "lon": "-83.1362401",
      "org": "River Rouge Sch Dist"
     },
     {
-     "dhash": "2fd2f10a1697f15a",
+     "dhash": "2012fc5c841886ca",
      "lat": "42.2710321",
-     "loc": "Clarence B. Sabbath Middle School (6&#226;&#8364;&#8220;8)",
+     "loc": "Clarence B. Sabbath Middle School (6&#8211;8)",
      "lon": "-83.1465569",
      "org": "River Rouge Sch Dist"
     },
@@ -11230,9 +11223,9 @@
      "org": "River Rouge Sch Dist"
     },
     {
-     "dhash": "062efc52284b0a55",
+     "dhash": "1692d5f5f230096d",
      "lat": "42.2744022",
-     "loc": "River Rouge STEM Academy (PreK&#226;&#8364;&#8220;8)",
+     "loc": "River Rouge STEM Academy (PreK&#8211;8)",
      "lon": "-83.1307077",
      "org": "River Rouge Sch Dist"
     },
@@ -14583,9 +14576,9 @@
      "org": "ESU 01 - South Sioux City Community Schools"
     },
     {
-     "dhash": "49a9f0ca6aa309be",
+     "dhash": "b3f39e1ff96f9142",
      "lat": "42.113191",
-     "loc": "Umo&#226;&#129;&#191;ho&#226;&#129;&#191; Nation Public School",
+     "loc": "Umo&#8319;ho&#8319; Nation Public School",
      "lon": "-96.355323",
      "org": "ESU 01 - Umo Ho Nation Public School"
     },
@@ -29306,9 +29299,9 @@
      "org": "State of Utah Department of Technology Services"
     },
     {
-     "dhash": "66c49eac730b0db8",
+     "dhash": "7032b531dc1bf37c",
      "lat": "38.5738642",
-     "loc": "Assessor&#226;&#8364;&#8482;s Office",
+     "loc": "Assessor&#8217;s Office",
      "lon": "-109.548162",
      "org": "State of Utah Department of Technology Services"
     },

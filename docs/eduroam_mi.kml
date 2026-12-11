@@ -3380,14 +3380,14 @@
     </Placemark>
     <Placemark>
       <name>River Rouge Sch Dist</name>
-      <description><![CDATA[<b>Name:</b> Ann Visger Preparatory Academy (PreK&#226;&#8364;&#8220;5)<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA2<br><b>AP:</b> 5<br>]]></description>
+      <description><![CDATA[<b>Name:</b> Ann Visger Preparatory Academy (PreK&#8211;5)<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA2<br><b>AP:</b> 5<br>]]></description>
       <Point>
         <coordinates>-83.1362401,42.2645855,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
       <name>River Rouge Sch Dist</name>
-      <description><![CDATA[<b>Name:</b> Clarence B. Sabbath Middle School (6&#226;&#8364;&#8220;8)<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA2<br><b>AP:</b> 5<br>]]></description>
+      <description><![CDATA[<b>Name:</b> Clarence B. Sabbath Middle School (6&#8211;8)<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA2<br><b>AP:</b> 5<br>]]></description>
       <Point>
         <coordinates>-83.1465569,42.2710321,0</coordinates>
       </Point>
@@ -3408,7 +3408,7 @@
     </Placemark>
     <Placemark>
       <name>River Rouge Sch Dist</name>
-      <description><![CDATA[<b>Name:</b> River Rouge STEM Academy (PreK&#226;&#8364;&#8220;8)<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA2<br><b>AP:</b> 5<br>]]></description>
+      <description><![CDATA[<b>Name:</b> River Rouge STEM Academy (PreK&#8211;8)<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA2<br><b>AP:</b> 5<br>]]></description>
       <Point>
         <coordinates>-83.1307077,42.2744022,0</coordinates>
       </Point>

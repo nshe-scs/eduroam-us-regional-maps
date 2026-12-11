@@ -810,7 +810,7 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>San JosÃ© State University</name>
+      <name>San José State University</name>
       <description><![CDATA[<b>Name:</b> San Jose State University<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA2<br><b>AP:</b> 3000<br>]]></description>
       <Point>
         <coordinates>-121.8812758,37.3351424,0</coordinates>

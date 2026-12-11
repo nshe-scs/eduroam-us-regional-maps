@@ -4220,7 +4220,7 @@
     </Placemark>
     <Placemark>
       <name>State of Utah Department of Technology Services</name>
-      <description><![CDATA[<b>Name:</b> Assessor&#226;&#8364;&#8482;s Office<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA2+WPA<br><b>AP:</b> -<br>]]></description>
+      <description><![CDATA[<b>Name:</b> Assessor&#8217;s Office<br><b>Address:</b> , <br><b>SSID:</b> eduroam<br><b>Enc:</b> WPA2+WPA<br><b>AP:</b> -<br>]]></description>
       <Point>
         <coordinates>-109.548162,38.5738642,0</coordinates>
       </Point>

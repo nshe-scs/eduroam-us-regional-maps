@@ -2,6 +2,48 @@
 
 Newest first. Each entry lists the service locations added to, removed from or moved within a region since the previous run.
 
+## 2026-12-11 06:40 UTC
+
+8 added, 9 removed across 7 region(s).
+
+### Arizona — 92 → 92
+
+- **added** Mary C O’Brien Accommodation District #90 — Pinal County Schools Business Services `(33.0320282, -111.3866781)`
+- **removed** Mary C Oâ€™Brien Accommodation District #90 — Pinal County Schools Business Services `(33.0320282, -111.3866781)`
+
+### California — 192 → 192
+
+- **added** San José State University — San Jose State University `(37.3351424, -121.8812758)`
+- **removed** San JosÃ© State University — San Jose State University `(37.3351424, -121.8812758)`
+
+### Colorado — 20 → 20
+
+- **added** Nicole’s House — Dobbs Farms `(39.6048851, -104.7476634)`
+- **removed** Nicoleâ€™s House — Dobbs Farms `(39.6048851, -104.7476634)`
+
+### Massachusetts — 86 → 85
+
+- **removed** Whitehead Institute — Whitehead Institute `(42.3634197, -71.089366)`
+
+### Michigan — 518 → 518
+
+- **added** River Rouge Sch Dist — Ann Visger Preparatory Academy (PreK&#8211;5) `(42.2645855, -83.1362401)`
+- **added** River Rouge Sch Dist — Clarence B. Sabbath Middle School (6&#8211;8) `(42.2710321, -83.1465569)`
+- **added** River Rouge Sch Dist — River Rouge STEM Academy (PreK&#8211;8) `(42.2744022, -83.1307077)`
+- **removed** River Rouge Sch Dist — Ann Visger Preparatory Academy (PreK&#226;&#8364;&#8220;5) `(42.2645855, -83.1362401)`
+- **removed** River Rouge Sch Dist — Clarence B. Sabbath Middle School (6&#226;&#8364;&#8220;8) `(42.2710321, -83.1465569)`
+- **removed** River Rouge Sch Dist — River Rouge STEM Academy (PreK&#226;&#8364;&#8220;8) `(42.2744022, -83.1307077)`
+
+### Nebraska — 366 → 366
+
+- **added** ESU 01 - Umo Ho Nation Public School — Umo&#8319;ho&#8319; Nation Public School `(42.113191, -96.355323)`
+- **removed** ESU 01 - Umo Ho Nation Public School — Umo&#226;&#129;&#191;ho&#226;&#129;&#191; Nation Public School `(42.113191, -96.355323)`
+
+### Utah — 788 → 788
+
+- **added** State of Utah Department of Technology Services — Assessor&#8217;s Office `(38.5738642, -109.548162)`
+- **removed** State of Utah Department of Technology Services — Assessor&#226;&#8364;&#8482;s Office `(38.5738642, -109.548162)`
+
 ## 2026-12-09 06:40 UTC
 
 1 added across 1 region(s).
