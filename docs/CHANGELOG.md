@@ -2,6 +2,18 @@
 
 Newest first. Each entry lists the service locations added to, removed from or moved within a region since the previous run.
 
+## 2026-12-12 06:37 UTC
+
+4 added, 1 removed across 1 region(s).
+
+### Florida — 135 → 138
+
+- **added** Florida Atlantic University — Florida Atlantic University - John D. MacArthur Campus at Jupiter `(26.8875012, -80.1170355)`
+- **added** Florida Atlantic University — Florida Atlantic University Boca Campus `(26.3767589, -80.1037721)`
+- **added** Florida Atlantic University — Florida Atlantic University Davie Campus `(26.0825196, -80.2357488)`
+- **added** Florida Atlantic University — Florida Atlantic University Harbor Branch `(27.5339685, -80.3554998)`
+- **removed** Florida Atlantic University — Florida Atlantic University `(26.3767589, -80.1037721)`
+
 ## 2026-12-11 06:40 UTC
 
 8 added, 9 removed across 7 region(s).

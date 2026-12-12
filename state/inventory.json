@@ -1,5 +1,5 @@
 {
- "last_changed": "2026-12-11",
+ "last_changed": "2026-12-12",
  "regions": {
   "ak": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
@@ -4304,7 +4304,7 @@
   "fl": {
    "attribution_sha256": "5a656e76940a6817f2f01c9c9178a943b0f757192802c09b35e007dfd86ca2ab",
    "boundary_sha256": "9e2045304e9de8fa433e0226bffe795c9dda4057d7334c7ae25c418a2fd7e33e",
-   "count": 135,
+   "count": 138,
    "name": "Florida",
    "placemarks": [
     {
@@ -4357,10 +4357,31 @@
      "org": "Florida Agricultural and Mechanical University"
     },
     {
-     "dhash": "1aa00255c8f85c19",
+     "dhash": "c9c41809717532ef",
+     "lat": "26.8875012",
+     "loc": "Florida Atlantic University - John D. MacArthur Campus at Jupiter",
+     "lon": "-80.1170355",
+     "org": "Florida Atlantic University"
+    },
+    {
+     "dhash": "5058a1fa5a8ff21b",
      "lat": "26.3767589",
-     "loc": "Florida Atlantic University",
+     "loc": "Florida Atlantic University Boca Campus",
      "lon": "-80.1037721",
+     "org": "Florida Atlantic University"
+    },
+    {
+     "dhash": "512e701272ae22f4",
+     "lat": "26.0825196",
+     "loc": "Florida Atlantic University Davie Campus",
+     "lon": "-80.2357488",
+     "org": "Florida Atlantic University"
+    },
+    {
+     "dhash": "a29d2f096f41be3f",
+     "lat": "27.5339685",
+     "loc": "Florida Atlantic University Harbor Branch",
+     "lon": "-80.3554998",
      "org": "Florida Atlantic University"
     },
     {
@@ -5211,35 +5232,35 @@
      "org": "University of North Florida"
     },
     {
-     "dhash": "85c0f6794cbad37d",
+     "dhash": "d7e1cb6e7e89d350",
      "lat": "27.9444201",
      "loc": "USF Center for Advanced Learning and Simulation (CAMLS)",
      "lon": "-82.4558967",
      "org": "University of South Florida"
     },
     {
-     "dhash": "a19b974704f00232",
+     "dhash": "8df15b32b246422a",
      "lat": "27.9437422",
      "loc": "USF Morsani College of Medicine",
      "lon": "-82.4493875",
      "org": "University of South Florida"
     },
     {
-     "dhash": "e1e07b68302673e4",
+     "dhash": "620af2b4a2037f79",
      "lat": "27.7633053",
      "loc": "USF Saint Petersburg Campus",
      "lon": "-82.6350207",
      "org": "University of South Florida"
     },
     {
-     "dhash": "99bde80dd8a221a7",
+     "dhash": "9f94f58dd1128c0c",
      "lat": "27.3916217",
      "loc": "USF Sarasota-Manatee Campus",
      "lon": "-82.5630583",
      "org": "University of South Florida"
     },
     {
-     "dhash": "6e0786ca2ff58ea6",
+     "dhash": "b36fe1e35e661180",
      "lat": "28.0545788",
      "loc": "USF Tampa Campus",
      "lon": "-82.4136184",

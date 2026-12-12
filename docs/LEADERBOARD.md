@@ -1,8 +1,8 @@
 # eduroam service locations by region
 
-**4,833** eduroam service locations across **52** regions.
+**4,836** eduroam service locations across **52** regions.
 
-Data last changed: 2026-12-11
+Data last changed: 2026-12-12
 
 Source: the public eduroam location database at [monitor.eduroam.org](https://monitor.eduroam.org/kml/us.kml).
 
@@ -19,13 +19,13 @@ Source: the public eduroam location database at [monitor.eduroam.org](https://mo
 | 9 | Pennsylvania | 148 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_pa.kml) |
 | 10 | Minnesota | 145 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_mn.kml) |
 | 11 | Texas | 142 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_tx.kml) |
-| 12 | Washington | 137 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_wa.kml) |
-| 13 | Florida | 135 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_fl.kml) |
+| 12 | Florida | 138 | +3 | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_fl.kml) |
+| 13 | Washington | 137 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_wa.kml) |
 | 14 | North Carolina | 133 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_nc.kml) |
 | 15 | Virginia | 110 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_va.kml) |
 | 16 | Oregon | 95 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_or.kml) |
 | 17 | Arizona | 92 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_az.kml) |
-| 18 | Massachusetts | 85 | −1 | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_ma.kml) |
+| 18 | Massachusetts | 85 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_ma.kml) |
 | 19 | Missouri | 77 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_mo.kml) |
 | 20 | Ohio | 73 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_oh.kml) |
 | 21 | Georgia | 63 | – | [KML](https://nshe-scs.github.io/eduroam-us-regional-maps/eduroam_ga.kml) |
